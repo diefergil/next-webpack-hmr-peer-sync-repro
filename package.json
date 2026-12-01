@@ -1,0 +1,17 @@
+{
+  "name": "next-webpack-hmr-peer-sync-repro",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack --hostname 127.0.0.1 --port 3360",
+    "reproduce": "node reproduce.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.0-canary.75",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2"
+  }
+}

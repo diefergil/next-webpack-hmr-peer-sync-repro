@@ -1,0 +1,20 @@
+
+Operating System:
+  Platform: darwin
+  Arch: arm64
+  Version: Darwin Kernel Version 25.5.0: Mon Apr 27 20:41:19 PDT 2026; root:xnu-12377.121.6~2/RELEASE_ARM64_T8122
+  Available memory (MB): 24576
+  Available CPU cores: 8
+Binaries:
+  Node: 24.15.0
+  npm: 11.12.1
+  Yarn: 1.22.22
+  pnpm: 10.28.2
+Relevant Packages:
+  next: 16.5.0-canary.75 // Latest available version is detected (16.5.0-canary.75).
+  eslint-config-next: N/A
+  react: 19.2.0
+  react-dom: 19.2.0
+  typescript: N/A
+Next.js Config:
+  output: N/A
